@@ -10,12 +10,13 @@ Specialized in scalable microservices architectures, cloud infrastructure manage
 ---
 
 ### Tech Stack
-
-* **Languages:** Python, Solidity, Java, JavaScript / TypeScript, C++, C#, PHP
-* **Backend & Cloud:** Node.js, Express, Microservices, RESTful APIs, AWS, Azure, Google Cloud, Docker, CI/CD, Linux
-* **Data Science & AI:** Machine Learning, Reinforcement Learning, Predictive Models, Big Data, Local AI (Ollama, vLLM, ComfyUI)
-* **Blockchain & Web3:** Ethereum, Hyperledger Besu, Hardhat, Smart Contracts, Web3.js, Ethers.js, Alastria
-* **Databases:** PostgreSQL, MongoDB, MySQL, Data Architecture
+* **Languages:** Node.js, TypeScript, JavaScript, Python, Solidity, Java, C++, C#, PHP.
+* **Data Science & AI:** Machine Learning, Predictive Models, Big Data, Local AI.
+* **Architecture:** Microservices, RabbitMQ, Kafka, RESTful APIs.
+* **Cloud & DevOps:** AWS, Azure, GCP, Docker, CI/CD, Linux, Hardware (GPUs/Servers).
+* **Web3 & Blockchain:** Smart Contracts, Ethereum, Hardhat, Web3.js, Ethers.js, Nodes.
+* **Databases:** PostgreSQL, MySQL, MongoDB, Data Architecture.
+* **Frontend & Methodologies:** React Native, Vue.js, Scrum, Agile.
 
 ---
 
