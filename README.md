@@ -21,5 +21,5 @@ Specialized in scalable microservices architectures, cloud infrastructure manage
 ---
 
 **How to reach me:**
-* LinkedIn: [in/david-bruguera-tornés](https://www.linkedin.com/in/david-bruguera-torn%C3%A9s/)
+* LinkedIn: [in/fullstack-david-bruguera-tornes](https://www.linkedin.com/in/fullstack-david-bruguera-tornes)
 * Email: david.bruguera.tornes@gmail.com
